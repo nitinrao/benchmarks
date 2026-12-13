@@ -104,6 +104,9 @@
     "kernel": [
       "KERNEL_API_KEY"
     ],
+    "mosaic": [
+      "MOSAIC_API_KEY"
+    ],
     "notte": [
       "NOTTE_API_KEY"
     ],
@@ -128,6 +131,9 @@
     ],
     "kernel": [
       "KERNEL_API_KEY"
+    ],
+    "mosaic": [
+      "MOSAIC_API_KEY"
     ],
     "notte": [
       "NOTTE_API_KEY"
